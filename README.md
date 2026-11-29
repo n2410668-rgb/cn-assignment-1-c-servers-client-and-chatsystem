@@ -6,11 +6,11 @@ Due: 23 November, groups of <5
 
 | # | Name | Roll No | Assigned part |
 |---|------|---------|----------------|
-| 1 | Noor Fatima | 250901020 | Tutorial 1–3: Daytime server/client, portable socket layer (`net.hpp`) |
-| 2 | Umama Khan | 250901013 | Tutorial 4–6: Echo server/client, web server, message framing |
+| 1 | Noor Fatima | 250901020 | chat system (`net.hpp`) |
+| 2 | Umama Khan | 250901013 | server crashing  |
 | 3 | Naba Rana | 250901017 | Tutorial 7–8: Thread-per-client server, `select()` server, multi-client web server |
-| 4 | Izza Ul Islam | 250901068 | Multi-user chat system (`chat_server.cpp`, `chat_client.cpp`), GitHub repo and final submission |
-| 5 | Kasaf Azmat | 250901009 | Bonus: script that crashes the provided server code |
+| 4 | Izza Ul Islam | 250901068 | Echo , web and client  (`chat_server.cpp`, `chat_client.cpp`), GitHub repo and final submission |
+| 5 | Kasaf Azmat | 250901009 | basic TCP PROGRAMMING |
 
 > If any name/roll number or assigned part above is wrong, edit this table directly on GitHub (pencil icon) or fix it locally and push again.
 
