@@ -1,0 +1,13 @@
+Assignment 1 – Computer Networks
+Member 2: Echo, Web Server and Message Framing
+
+Tutorial 4 – Echo Server and Client
+Implemented and tested an echo server and client using TCP sockets. The client sent a message, and the server returned the same message.
+
+Tutorial 5 – Web Server
+Implemented a basic C++ web server. Created index.html, about.html and style.css in the www folder. Tested the pages using a web browser.
+
+Tutorial 6 – Message Framing
+Implemented length-prefixed message framing. Tested communication between the frame server and client. The server converted messages to uppercase and sent them back.
+
+Screenshots of all three tutorials are included in the screenshots folder.
